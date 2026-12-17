@@ -10,21 +10,20 @@
 - 查询当前歌曲和播放状态、播放/暂停/上一首/下一首：读取和操作 Windows 系统媒体会话（SMTC）。
 
 ## 用法
-
+```
 在 PowerShell 或 CMD 中：
 
 .\cloudmusic.cmd status
-.\cloudmusic.cmd play 438462713       # 歌曲《My Jinji》的明文数字 ID
-.\cloudmusic.cmd playlist 123456789   # 歌单 ID
-.\cloudmusic.cmd addnext 185726       # 添加到“下一首播放”
+.\cloudmusic.cmd play 438462713       
+.\cloudmusic.cmd playlist 123456789   
+.\cloudmusic.cmd addnext 185726      
 .\cloudmusic.cmd resume
 .\cloudmusic.cmd pause
 .\cloudmusic.cmd next
 .\cloudmusic.cmd prev
-.\cloudmusic.cmd seek 30              # 也可 +10 / -10
-.\cloudmusic.cmd volume 60            # 桌面端应用内音量 0-100
-.\cloudmusic.cmd mode random          # cycle / single / random / order
-.\cloudmusic.cmd help
+.\cloudmusic.cmd seek 30             
+.\cloudmusic.cmd volume 60        
+.\cloudmusic.cmd mode random        
 ```
 
 歌曲 ID 就是 `https://music.163.com/#/song?id=...` 链接里的数字。
